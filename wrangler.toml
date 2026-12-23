@@ -1,0 +1,12 @@
+name = "tonights-sky"
+compatibility_date = "2026-12-01"
+pages_build_output_dir = "dist"
+
+# Create with: npx wrangler kv namespace create SKY_CACHE   (then paste the id)
+[[kv_namespaces]]
+binding = "SKY_CACHE"
+id = "fab10282341840ff95213d70e4c8291e"
+
+# Secret, never commit it:
+#   production: npx wrangler pages secret put GROQ_API_KEY
+#   local:      put GROQ_API_KEY=... in .dev.vars

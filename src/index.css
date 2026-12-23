@@ -1,0 +1,10 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+body { background:#05070E; color:#E8ECF5; font-family:'Instrument Sans',system-ui,sans-serif; }
+.serif { font-family:'Instrument Serif',Georgia,serif; }
+.glass { @apply rounded-3xl border border-white/10 bg-white/[.04] backdrop-blur-md; }
+.btn { @apply rounded-full border border-white/15 px-4 py-2 text-sm font-medium focus-visible:outline focus-visible:outline-2; }
+.btn-solid { @apply btn border-transparent bg-slate-100 text-slate-950; }
+/* Night vision: multiplying by pure red removes all green and blue light */
+.night-veil { position:fixed; inset:0; background:#f00; mix-blend-mode:multiply; pointer-events:none; z-index:100; }
